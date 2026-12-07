@@ -59,7 +59,6 @@ The project brings together database development, data preprocessing, analytical
 | Technology | Application |
 |---|---|
 | SQL Server | Database design, data cleaning, and transformation |
-| Python | Data preprocessing and analysis |
 | Power BI | Interactive dashboards and data visualization |
 | DAX | Analytical calculations and performance measures |
 | Excel | Data inspection and preliminary analysis |
@@ -221,7 +220,7 @@ The project includes 13 main deliverables covering database development, data an
 |---|---|---|
 | 01 | SQL Database Script | Database creation, data cleaning, and transformation. |
 | 02 | Database Design | ERD and database schema lineage. |
-| 03 | Data Preprocessing Documentation | Python preprocessing notebook documentation in PDF format. |
+| 03 | Data Preprocessing Documentation | Documentation of the data preprocessing steps in PDF format. |
 | 04 | Stakeholder Analysis Report | Stakeholder identification and analysis. |
 | 05 | Project Planning | Project scope, objectives, methodology, and execution plan. |
 | 06 | Analytical Questions | Questions guiding the analytical investigation. |
