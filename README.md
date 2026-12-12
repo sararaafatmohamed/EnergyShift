@@ -171,6 +171,7 @@ This project was developed collaboratively by a team of six Junior Data Analysts
 - SQL data cleaning.
 - SQL schema design.
 - Energy Transition Dashboard development.
+- Drill-Through page development.
 - Presentation design.
 
 ### Seif Eldeen Ahmed
@@ -178,7 +179,7 @@ This project was developed collaboratively by a team of six Junior Data Analysts
 - SQL data cleaning.
 - Data Preprocessing Documentation.
 - Critical Minerals & Commodity Markets Dashboard.
-- Dashboard development.
+- Drill-Through page development.
 - Presentation design.
 
 ### Nourhan Mohamed
