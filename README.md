@@ -176,7 +176,7 @@ This project was developed collaboratively by a team of six Junior Data Analysts
 ### Seif Eldeen Ahmed
 
 - SQL data cleaning.
-- SQL schema design.
+- Data Preprocessing Documentation.
 - Critical Minerals & Commodity Markets Dashboard.
 - Dashboard development.
 - Presentation design.
