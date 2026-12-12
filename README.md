@@ -41,7 +41,7 @@
 
 The project explores the global energy system through data analysis, focusing on energy production and consumption, the transition toward renewable energy, energy security, carbon emissions, critical minerals, and emerging energy technologies.
 
-Using **SQL Server, Python, and Power BI**, EnergyShift transforms complex global energy datasets into meaningful insights and interactive visualizations, helping uncover trends, challenges, and opportunities shaping the future of energy worldwide.
+Using **SQL Server and Power BI**, EnergyShift transforms complex global energy datasets into meaningful insights and interactive visualizations, helping uncover trends, challenges, and opportunities shaping the future of energy worldwide.
 
 The project brings together database development, data preprocessing, analytical exploration, and interactive storytelling through six interconnected analytical dashboards.
 
